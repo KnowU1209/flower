@@ -1,0 +1,7 @@
+flask
+flask-cors
+ultralytics
+Pillow
+python-dotenv
+openai
+google-genai

@@ -1,0 +1,7 @@
+{
+  "name": "鲜花识别系统",
+  "description": "基于 YOLOv8 与 AI 技术的智能花卉识别系统，极速识别，深度解读花语与养护知识。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
